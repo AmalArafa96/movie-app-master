@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    scroll-padding-top: 2rem;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  /* custom scroll bar */
+  html::-webkit-scrollbar {
+    width: 0.5rem;
+    background-color: var(--text-color);
+  }
+  html::-webkit-scrollbar-thumb {
+    background-color: var(--main-color);
+    border-radius: 5rem;
+  }
+  
+  /* custom scroll bar */
+  body {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  /*add classes*/
+    .main-color{color: #ff2c1f;}
+    .main-color-bg{
+      background-color: #ff2c1f;
+    }
+    .text-color{color:#020307;}
+    .cursor-pointer{
+      cursor: pointer;
+    }
+    a{
+      text-decoration: none;
+    }
+    .max-width{max-width:1000px;}
+    .fs-14{
+     font-size: 14px;
+    }
+    .fs-12{
+      font-size: 12px;
+     }
+/*end classes*/
+
+
+
+
+
+
+/* لما يتضاف كلاس shadow على الـ nav */
+nav.navbar.shadow {
+  background-color: #fff !important;
+  box-shadow: 0 0 6px rgba(14, 55, 54, 0.15);
+  transition: background-color .25s ease, box-shadow .25s ease;
+}
+
+/* الروابط والـ brand لما الناف بار يبقى في حالة shadow */
+nav.navbar.shadow .nav-link,
+nav.navbar.shadow .navbar-brand {
+  color: #ff2c1f !important;
+  transition: color .25s ease;
+}
+@media (max-width: 768px) {
+  .navbar-collapse {
+    background-color: white; /* الخلفية اللي هتظهر ورا اللنكات */
+    padding: 5px;
+    border-radius: 8px;
+  }
+
+  .navbar-collapse .nav-link {
+    color: #ff2c1f !important; 
+  }
+
+  .navbar-collapse .btn {
+    width: 100%; 
+    text-align: center;
+    margin-top: 10px;
+  }
+}
+
+
+/*end navbar */
+  /*start home*/
+  .home {
+    background-image: url(../img/home3.jpg);
+    background-position: center;
+    background-size: cover;
+  }
+   /*end home*/
+
+   /*start comming soon */
+   .box-img img { 
+    object-fit: cover;
+    cursor: pointer; 
+    transition: 0.2s all linear;
+    height: 300px;
+  }
+  .box-img img:hover {
+    transform:translateY(-10px);
+  }
+  /*end comming soon */
+
+  /*start news*/
+  .news form input[type="email"] {
+    border: 0;
+    outline: 0;
+    width: 300px;
+  }
+  .news input::placeholder {
+    color: black;
+    font-size: 16px;
+    font-weight: 400;
+    padding: 5px;
+  }
+  
+   /*end news*/
+
+    /*start footer*/
+      .social-icons a {
+        width: 55px;
+        height: 55px;
+        line-height: 55px;
+        border: 4px solid rgb(2, 3, 7, 0.4) ;
+        transition: 0.2s all linear;
+      }
+      .social-icons a:hover {
+        background-color: #ff2c1f !important;
+      }
+      .social-icons a:hover i {
+        color: #fff !important;
+      }
+       /*end footer*/
+     
+       /* media */
+       @media (max-width: 767px) {
+        /* بيشتغل المؤثرات لما بعمل click مش هوفر لان active بينضاف بعد ماعمل click*/
+        .navbar.active {
+          display: block !important;
+          position: absolute;
+          top:40px;
+          left: 0;
+          background:#0077b6;
+          width: 100%;
+          z-index: 999;
+          padding: 10px 0;
+          border-radius: 10px;
+        }
+      
+        .navbar.active li {
+          margin:  15px;
+        }
+      
+        
+        .navbar.active li a {
+          display: block;
+          padding: 12px 15px;
+          background-color:#fff;   
+          color:#ff2c1f;               
+          border-radius: 10px;
+          transition: background-color 0.3s ease, transform 0.2s ease;
+          
+        }
+      
+        .navbar.active li a:hover {
+          transform: translateY(-8px);
+          background-color: #fff;
+         
+        }
+      }
+     
+      
